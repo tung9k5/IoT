@@ -1,0 +1,9 @@
+libraries/
+
+*.tmp
+*.bak
+
+*.hex
+*.elf
+
+.pio/
